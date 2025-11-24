@@ -1,0 +1,7 @@
+{
+  "name": "Babtee Logistics Manager",
+  "description": "A comprehensive logistics management system for Babtee Transportation. Handles shipment tracking, warehousing, driver routing, and financial reporting from Nigeria to Freetown.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
